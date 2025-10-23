@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soap Benefits</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header (same as home) -->
+  <header>
+    <div class="top-bar">
+        <h1>Hopeworth</h1>
+      <div class="icons">
+        <button id="cartBtn"><img src="https://img.icons8.com/ios-filled/50/2e4634/shopping-cart.png" alt="Cart"></button>
+        <button id="menuBtn"><img src="https://img.icons8.com/ios-filled/50/2e4634/menu.png" alt="Menu"></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Dropdown Menu -->
+  <div id="dropdownMenu" class="dropdown-menu">
+    <a href="home.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="benefits.html">Benefits</a>
+    <a href="about.html">About Us</a>
+  </div>
+
+  <!-- Cart Modal -->
+  <div id="cartModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeCart()">×</span>
+      <h2>Your Cart</h2>
+      <p>No items in your cart yet!</p>
+    </div>
+  </div>
+
+  <main class="benefits-container">
+    <h2 class="page-title">Our Soap Benefits</h2>
+
+    <!-- Carrot Soap -->
+    <div class="benefit-card">
+      <img src="Carrot soap.jpeg" alt="Carrot Soap" class="soap-image">
+      <h3>Carrot Soap</h3>
+      <div class="benefits">
+        <p>Carrot soap is rich in vitamins, antioxidants, and beta-carotene, which offer numerous benefits for the skin. It is particularly known for brightening and moisturizing the skin, fighting signs of aging, and addressing issues like acne and blemishes.</p>
+        <p>கேரட் சோப்பு, சருமத்தைப் பொலிவாக்குவதற்கும், வறட்சியைக் குறைப்பதற்கும், நிறமாற்றத்தைத் தடுப்பதற்கும் உதவும். இது சருமத்தில் உள்ள ஊட்டச்சத்துக்கள் மற்றும் ஆன்டிஆக்ஸிடன்ட்களால், சருமத்தை புத்துணர்ச்சியுடன் வைத்திருக்க உதவுகிறது.</p>
+      </div>
+    </div>
+
+    <!-- Beetroot Soap -->
+    <div class="benefit-card">
+      <img src="Beetroot soap.jpeg" alt="Beetroot Soap" class="soap-image">
+      <h3>Beetroot Soap</h3>
+      <div class="benefits">
+        <p>brighten skin tone, hydrate and nourish the skin, reduce signs of aging like wrinkles, and fight acne and inflammation. It is rich in vitamins and antioxidants that help improve skin texture, promote a healthy glow</p>
+        <p>இது சருமத்தை ஈரப்பதமாக்குகிறது, நிறமி, கறைகள் மற்றும் கரு வளையங்களை குறைத்து, பிரகாசமான மற்றும் இளஞ்சிவப்பு நிறத்தை அளிக்கிறது. மேலும், இது சரும சுருக்கங்களைத் தடுத்து, முகப்பரு இல்லாத சருமத்தை அளித்து, பட்டுப் போன்ற மிருதுவான சருமத்தைப் பெறவும் உதவுகிறது.</p>
+      </div>
+    </div>
+
+    <!-- Charcoal Soap -->
+    <div class="benefit-card">
+      <img src="Charcoal soap.jpeg" alt="Charcoal Soap" class="soap-image">
+      <h3>Charcoal Soap</h3>
+      <div class="benefits">
+        <p>Charcoal soap benefits include deep cleansing pores by absorbing toxins, excess oil, and impurities, which helps reduce acne and blackheads.</p>
+        <p>சருமத்தில் உள்ள அழுக்குகளையும், எண்ணெயையும் உறிஞ்சி, துளைகளை சுத்தப்படுத்துவது, முகப்பருவைக் கட்டுப்படுத்துவது, சருமத்தின் எண்ணெய் பசையை சமப்படுத்துவது மற்றும் நச்சுக்களை வெளியேற்றுவது ஆகும். இது சருமத்தில் உள்ள மாசுக்கள் மற்றும் நச்சுக்களை உறிஞ்சி, சருமத்தை சுத்தமாகவும், புத்துணர்ச்சியுடனும் வைத்திருக்க உதவுகிறது.</p>
+      </div>
+    </div>
+
+    <!-- Coffee Soap -->
+    <div class="benefit-card">
+      <img src="Coffee soap.jpeg" alt="Coffee Soap" class="soap-image">
+      <h3>Coffee Soap</h3>
+      <div class="benefits">
+        <p>Coffee soap provides benefits such as gentle exfoliation, improved blood circulation, and antioxidant protection, which can lead to softer, brighter skin.</p>
+        <p>சருமத்தை புதுப்பித்தல், சுருக்கங்களைக் குறைத்தல், வறட்சியைக் கையாளுதல் மற்றும் சரும நிறத்தை மேம்படுத்துதல் ஆகியவை ஆகும். இது சருமத்தை சுத்தப்படுத்தவும், இறந்த செல்களை நீக்கவும் உதவுகிறது, மேலும் சருமத்தை புத்துணர்ச்சியுடனும் பளபளப்பாகவும் மாற்றுகிறது.</p>
+      </div>
+    </div>
+
+    <!-- Kuppaimeni Soap -->
+    <div class="benefit-card">
+      <img src="Kuppaimeni soap.jpeg" alt="Kuppaimeni Soap" class="soap-image">
+      <h3>Kuppaimeni Soap</h3>
+      <div class="benefits">
+        <p>Kuppaimeni soap benefits include fighting acne and blemishes, reducing inflammation, detoxifying the skin, and lightening dark spots.</p>
+        <p>முகப்பரு, கரும்புள்ளிகள் போன்ற தோல் பிரச்சனைகளை நீக்குகிறது, சருமத்தை சுத்திகரித்து, அரிப்பு மற்றும் தோல் அழற்சியைக் குறைக்கிறது, மேலும் தேவையற்ற முடி வளர்ச்சியை கட்டுப்படுத்தவும் உதவுகிறது.</p>
+      </div>
+    </div>
+
+    <!-- Rice Flour Soap -->
+    <div class="benefit-card">
+      <img src="Rice soap.jpeg" alt="Rice Flour Soap" class="soap-image">
+      <h3>Rice Flour Soap</h3>
+      <div class="benefits">
+        <p>Rice flour soap benefits include gentle exfoliation, oil absorption, and skin brightening, which can lead to smoother, clearer, and more radiant-looking skin. It helps remove dead skin cells, reduces excess oil and shine, and can even out skin tone by diminishing the appearance of dark spots and pigmentation.</p>
+        <p>அரிசி மாவு சோப், சருமத்தை பொலிவாக்கவும், சுத்தம் செய்யவும், மேலும் இளமையாகவும் வைத்திருக்க உதவும். இது சருமத் துளைகளில் உள்ள அசுத்தங்களை நீக்குகிறது, கரும்புள்ளிகளை குறைக்கிறது மற்றும் சருமத்திற்கு புத்துணர்ச்சியூட்டுகிறது.</p>
+      </div>
+    </div>
+
+    <!-- Urad Dal Soap -->
+    <div class="benefit-card">
+      <img src="Urad dal soap.jpeg" alt="Urad Dal Soap" class="soap-image">
+      <h3>Urad Dal Soap</h3>
+      <div class="benefits">
+        <p>Urad dal soap benefits include deep cleansing, gentle exfoliation, and skin brightening, which can help remove dirt, dead skin cells, and tan.</p>
+        <p>சருமத்தை சுத்தம் செய்தல், இறந்த செல்களை நீக்குதல், மற்றும் சருமத்திற்கு பளபளப்பை அளித்தல் ஆகியவை ஆகும். இது சருமத்தை மென்மையாக்கவும், ஈரப்பதமாக்கவும் உதவுகிறது.</p>
+      </div>
+    </div>
+
+    <!-- Neem Soap -->
+    <div class="benefit-card">
+      <img src="Neem soap.jpeg" alt="Neem Soap" class="soap-image">
+      <h3>Neem Soap</h3>
+      <div class="benefits">
+        <p>Neem soap benefits include fighting acne and fungal infections due to its antibacterial and antifungal properties, while also moisturizing the skin without stripping natural oils.</p>
+        <p>சருமத்தில் ஏற்படும் அரிப்பு, தடிப்பு மற்றும் பூஞ்சைத் தொற்றுகளைக் குறைக்க உதவுகிறது, மேலும் இது சருமத்தை புத்துணர்ச்சியுடன் வைத்திருக்கவும், வறட்சியைக் குறைக்கவும் பயன்படும்.</p>
+      </div>
+    </div>
+
+    <!-- Aloe Vera Soap -->
+    <div class="benefit-card">
+      <img src="Alovera soap.jpeg" alt="Aloe Vera Soap" class="soap-image">
+      <h3>Aloe Vera Soap</h3>
+      <div class="benefits">
+        <p>Aloe vera soap benefits include hydrating and moisturizing skin, soothing irritated or sensitive skin due to its anti-inflammatory properties, and helping with skin conditions like acne and eczema.</p>
+        <p>சருமத்திற்கு ஈரப்பதம் அளிப்பது, வறட்சியைப் போக்குவது, சருமத்தை புத்துணர்ச்சியுடன் வைத்திருப்பது, சுருக்கங்களைக் குறைப்பது மற்றும் சருமப் பிரச்சனைகளுக்கு எதிராகப் பாதுகாப்பது போன்ற பல நன்மைகளை வழங்குகிறது. மேலும், இது பாக்டீரியா மற்றும் பூஞ்சை எதிர்ப்பு பண்புகளைக் கொண்டிருப்பதால் தோல் நோய்த்தொற்றுகளைத் தடுக்க உதவுகிறது.</p>
+      </div>
+    </div>
+
+    <!-- Turmeric Soap -->
+    <div class="benefit-card">
+      <img src="Turmeric soap.jpeg" alt="Turmeric Soap" class="soap-image">
+      <h3>Turmeric Soap</h3>
+      <div class="benefits">
+        <p>Turmeric soap benefits include reducing inflammation and redness, lightening dark spots, fighting acne by combating bacteria, and providing anti-aging effects through antioxidants. It can also soothe sensitive skin, improve texture, and protect against minor bacterial or fungal infections.</p>
+        <p>சருமத்தை பிரகாசமாக்குகிறது, முகப்பரு மற்றும் பிற சருமப் பிரச்சனைகளை குறைக்கிறது, சருமத்தில் ஏற்படும் அழற்சியைக் குறைக்கிறது மற்றும் சருமத்திற்கு ஊட்டமளிக்கிறது.</p>
+      </div>
+    </div>
+
+  </main>
+      
+  <!-- Footer with Icons -->
+  <footer>
+    <div class="footer-icons">
+      <a href="mailto:sdsowndharya@example.com"><img src="https://img.icons8.com/ios-filled/50/2e4634/new-post.png" alt="Email"></a>
+      <a href="https://maps.app.goo.gl/qxtSKuQERLzfXCTf9" target="_blank"><img src="https://img.icons8.com/ios-filled/50/2e4634/marker.png" alt="Location"></a>
+      <a href="https://www.instagram.com/sd.v___?igsh=aGRhNTFubjlmZWdi" target="_blank"><img src="https://img.icons8.com/ios-filled/50/2e4634/instagram-new.png" alt="Instagram"></a>
+    </div>
+    <div class="leaf-bg">
+      <img src="bottom leaf.jpeg" alt="Leaf Border">
+    </div>
+    </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

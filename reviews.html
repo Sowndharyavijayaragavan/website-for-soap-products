@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Reviews</title>
+  <link rel="stylesheet" href="style.css">
+  </head>
+</body>
+    <!-- Header -->
+  <header>
+    <div class="top-bar">
+      <h1>Reviews</h1>
+      <div class="icons">
+        <button id="cartBtn"><img src="https://img.icons8.com/ios-filled/50/2e4634/shopping-cart.png" alt="Cart"></button>
+        <button id="menuBtn"><img src="https://img.icons8.com/ios-filled/50/2e4634/menu.png" alt="Menu"></button>
+      </div>
+    </div>
+  </header>
+<!-- Dropdown Menu -->
+<div id="dropdownMenu" class="dropdown-menu">
+  <a href="home.html">Home</a>
+  <a href="shop.html">Shop</a>
+  <a href="benefits.html">Benefits</a>
+  <a href="about.html">About Us</a>
+</div>
+
+  <!-- Cart Modal -->
+  <div id="cartModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeCart()">×</span>
+      <h2>Your Cart</h2>
+      <p>No items in your cart yet! </p>
+    </div>
+  </div>
+</style>
+    
+<style>
+/* ===== Review Form ===== */
+.review-form {
+  max-width: 600px;
+  margin: 0 auto 20px auto;
+  padding: 15px;
+  background-color: #f1f1f1;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.review-form input,
+.review-form textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #375e2d;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.review-form button {
+  width: 180px;
+  padding: 12px;
+  background-color: #50775a;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  align-self: flex-start;
+}
+
+.review-form button:hover {
+  background-color: #3b5c44;
+}
+
+/* ===== Reviews Container ===== */
+.reviews-container {
+  max-width: 600px;
+  margin: 0 auto 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* ===== Single Review Card ===== */
+.review-card {
+  display: flex;
+  align-items: flex-start;
+  background-color: #f1f1f1;
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  gap: 15px;
+}
+
+.review-card img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.review-content h4 {
+  margin: 0 0 5px 0;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.review-content p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* ===== Popup Message ===== */
+.popup-message {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #81d48f;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  display: none;
+  font-size: 14px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  z-index: 1000;
+  animation: slideDown 0.3s ease-in-out;
+}
+
+@keyframes slideDown {
+  0% { transform: translateX(-50%) translateY(-20px); opacity: 0; }
+  100% { transform: translateX(-50%) translateY(0); opacity: 1; }
+}
+
+@media screen and (max-width: 480px) {
+  .review-card img {
+    width: 40px;
+    height: 40px;
+  }
+}
+</style>
+</head>
+<body>
+
+<h2 class="page-title">Welcome</h2>
+
+<!-- ===== Review Input Box (Always Top) ===== -->
+<div class="review-form">
+  <input type="text" id="reviewerName" placeholder="Your Name">
+  <textarea id="reviewText" placeholder="Write your review..." rows="4"></textarea>
+  <button onclick="addReview()">Submit Review</button>
+</div>
+
+<!-- ===== Reviews List ===== -->
+<div class="reviews-container" id="reviewsContainer">
+  <!-- Existing reviews will be rendered here using the shared icon -->
+</div>
+
+<!-- ===== Popup Message ===== --> 
+<div class="popup-message" id="popupMessage">Your review has been successfully submitted!</div>
+
+<script>
+// Single icon path for all reviews
+const defaultIcon = "person icon.jpeg";
+
+// Example existing reviews
+const initialReviews = [
+  { name: "Ravi", text: "Carrot Soap is amazing! My skin feels soft and fresh." },
+  { name: "Sowndharya", text: "Neem Soap really helped me with acne. Highly recommend!" }
+];
+
+// Render existing reviews
+const reviewsContainer = document.getElementById("reviewsContainer");
+initialReviews.forEach(review => {
+  const card = createReviewCard(review.name, review.text);
+  reviewsContainer.appendChild(card); // existing reviews at bottom
+});
+
+function createReviewCard(name, text) {
+  const card = document.createElement("div");
+  card.classList.add("review-card");
+
+  const img = document.createElement("img");
+  img.src = defaultIcon;
+  img.alt = "User";
+
+  const content = document.createElement("div");
+  content.classList.add("review-content");
+
+  const h4 = document.createElement("h4");
+  h4.textContent = name;
+
+  const p = document.createElement("p");
+  p.textContent = text;
+
+  content.appendChild(h4);
+  content.appendChild(p);
+  card.appendChild(img);
+  card.appendChild(content);
+
+  return card;
+}
+
+// Add new review at top
+function addReview() {
+  const name = document.getElementById("reviewerName").value.trim();
+  const text = document.getElementById("reviewText").value.trim();
+
+  if(name === "" || text === "") {
+    alert("Please fill in both fields!");
+    return;
+  }
+
+  const newCard = createReviewCard(name, text);
+  reviewsContainer.insertBefore(newCard, reviewsContainer.firstChild); // top
+
+  document.getElementById("reviewerName").value = "";
+  document.getElementById("reviewText").value = "";
+
+  const popup = document.getElementById("popupMessage");
+  popup.style.display = "block";
+  setTimeout(() => { popup.style.display = "none"; }, 2000);
+}
+</script>
+
+
+<!-- Bottom Section with Leaf -->
+  <footer>
+    <div class="footer-icons">
+      <a href="mailto:sdsowndharya@example.com"><img src="https://img.icons8.com/ios-filled/50/2e4634/new-post.png" alt="Email"></a>
+      <a href="https://maps.app.goo.gl/qxtSKuQERLzfXCTf9" target="_blank"><img src="https://img.icons8.com/ios-filled/50/2e4634/marker.png" alt="Location"></a>
+      <a href="https://www.instagram.com/sd.v___?igsh=aGRhNTFubjlmZWdi" target="_blank"><img src="https://img.icons8.com/ios-filled/50/2e4634/instagram-new.png" alt="Instagram"></a>
+    </div>
+    <div class="leaf-bg">
+      <img src="bottom leaf.jpeg" alt="Leaf Border">
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

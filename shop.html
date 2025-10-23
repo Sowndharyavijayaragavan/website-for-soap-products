@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hopeworth Naturals</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="top-bar">
+      <h1>Shop</h1>
+      <div class="icons">
+        <button id="cartBtn"><img src="https://img.icons8.com/ios-filled/50/2e4634/shopping-cart.png" alt="Cart"></button>
+        <button id="menuBtn"><img src="https://img.icons8.com/ios-filled/50/2e4634/menu.png" alt="Menu"></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Dropdown Menu -->
+<div id="dropdownMenu" class="dropdown-menu">
+  <a href="home.html">Home</a>
+  <a href="shop.html">Shop</a>
+  <a href="benefits.html">Benefits</a>
+  <a href="about.html">About Us</a>
+</div>
+
+  <!-- Cart Modal -->
+  <div id="cartModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeCart()">×</span>
+      <h2>Your Cart</h2>
+      <p>No items in your cart yet! </p>
+    </div>
+  </div>
+
+  <!-- Shop Section -->
+  <main class="shop-container">
+    <h2>Our Soap Collection</h2>
+    <div class="product-grid">
+
+      <!-- 🔹 Reusable Product Card -->
+      <div class="product-card">
+        <img src="Carrot soap.jpeg" alt="Carrot Soap">
+        <h3>Carrot Soap</h3>
+
+        <!-- ⭐ Rating -->
+        <div class="rating" data-value="0">
+          <span class="star" data-value="1">★</span>
+          <span class="star" data-value="2">★</span>
+          <span class="star" data-value="3">★</span>
+          <span class="star" data-value="4">★</span>
+          <span class="star" data-value="5">★</span>
+          <span class="rating-value">0</span>
+        </div>
+
+        <!-- ❤️ + Reviews -->
+        <div class="wishlist-reviews">
+          <span class="heart" onclick="toggleWishlist(this)">♡</span>
+          <a href="reviews.html" class="reviews-link">💬 Reviews</a>
+        </div>
+
+        <p class="price">₹80</p>
+        <button class="cart-btn">Add to Cart</button>
+      </div>
+
+      <!-- Beetroot Soap -->
+      <div class="product-card">
+        <img src="Beetroot soap.jpeg" alt="Beetroot Soap">
+        <h3>Beetroot Soap</h3>
+
+        <div class="rating" data-value="0">
+          <span class="star" data-value="1">★</span>
+          <span class="star" data-value="2">★</span>
+          <span class="star" data-value="3">★</span>
+          <span class="star" data-value="4">★</span>
+          <span class="star" data-value="5">★</span>
+          <span class="rating-value">0</span>
+        </div>
+
+        <div class="wishlist-reviews">
+          <span class="heart" onclick="toggleWishlist(this)">♡</span>
+          <a href="reviews.html" class="reviews-link">💬 Reviews</a>
+        </div>
+
+        <p class="price">₹70</p>
+        <button class="cart-btn">Add to Cart</button>
+      </div>
+
+      <!-- Charcoal Soap -->
+      <div class="product-card">
+        <img src="Charcoal soap.jpeg" alt="Charcoal Soap">
+        <h3>Charcoal Soap</h3>
+
+        <div class="rating" data-value="0">
+          <span class="star" data-value="1">★</span>
+          <span class="star" data-value="2">★</span>
+          <span class="star" data-value="3">★</span>
+          <span class="star" data-value="4">★</span>
+          <span class="star" data-value="5">★</span>
+          <span class="rating-value">0</span>
+        </div>
+
+        <div class="wishlist-reviews">
+          <span class="heart" onclick="toggleWishlist(this)">♡</span>
+          <a href="reviews.html" class="reviews-link">💬 Reviews</a>
+        </div>
+
+        <p class="price">₹110</p>
+        <button class="cart-btn">Add to Cart</button>
+      </div>
+
+      <!-- Coffee Soap -->
+      <div class="product-card">
+        <img src="Coffee soap.jpeg" alt="Coffee Soap">
+        <h3>Coffee Soap</h3>
+
+        <div class="rating" data-value="0">
+          <span class="star" data-value="1">★</span>
+          <span class="star" data-value="2">★</span>
+          <span class="star" data-value="3">★</span>
+          <span class="star" data-value="4">★</span>
+          <span class="star" data-value="5">★</span>
+          <span class="rating-value">0</span>
+        </div>
+
+        <div class="wishlist-reviews">
+          <span class="heart" onclick="toggleWishlist(this)">♡</span>
+          <a href="reviews.html" class="reviews-link">💬 Reviews</a>
+        </div>
+
+        <p class="price">₹65</p>
+        <button class="cart-btn">Add to Cart</button>
+      </div>
+
+      <!-- Kuppaimeni Soap -->
+      <div class="product-card">
+        <img src="Kuppaimeni soap.jpeg" alt="Kuppaimeni Soap">
+        <h3>Kuppaimeni Soap</h3>
+
+        <div class="rating" data-value="0">
+          <span class="star" data-value="1">★</span>
+          <span class="star" data-value="2">★</span>
+          <span class="star" data-value="3">★</span>
+          <span class="star" data-value="4">★</span>
+          <span class="star" data-value="5">★</span>
+          <span class="rating-value">0</span>
+        </div>
+
+        <div class="wishlist-reviews">
+          <span class="heart" onclick="toggleWishlist(this)">♡</span>
+          <a href="reviews.html" class="reviews-link">💬 Reviews</a>
+        </div>
+
+        <p class="price">₹115</p>
+        <button class="cart-btn">Add to Cart</button>
+      </div>
+
+      <!-- Rice Flour Soap -->
+      <div class="product-card">
+        <img src="Rice soap.jpeg" alt="Rice Flour Soap">
+        <h3>Rice Flour Soap</h3>
+
+        <div class="rating" data-value="0">
+          <span class="star" data-value="1">★</span>
+          <span class="star" data-value="2">★</span>
+          <span class="star" data-value="3">★</span>
+          <span class="star" data-value="4">★</span>
+          <span class="star" data-value="5">★</span>
+          <span class="rating-value">0</span>
+        </div>
+
+        <div class="wishlist-reviews">
+          <span class="heart" onclick="toggleWishlist(this)">♡</span>
+          <a href="reviews.html" class="reviews-link">💬 Reviews</a>
+        </div>
+
+        <p class="price">₹50</p>
+        <button class="cart-btn">Add to Cart</button>
+      </div>
+
+      <!-- Urad Dal Soap -->
+      <div class="product-card">
+        <img src="Urad dal soap.jpeg" alt="Urad Dal Soap">
+        <h3>Urad Dal Soap</h3>
+
+        <div class="rating" data-value="0">
+          <span class="star" data-value="1">★</span>
+          <span class="star" data-value="2">★</span>
+          <span class="star" data-value="3">★</span>
+          <span class="star" data-value="4">★</span>
+          <span class="star" data-value="5">★</span>
+          <span class="rating-value">0</span>
+        </div>
+
+        <div class="wishlist-reviews">
+          <span class="heart" onclick="toggleWishlist(this)">♡</span>
+          <a href="reviews.html" class="reviews-link">💬 Reviews</a>
+        </div>
+
+        <p class="price">₹110</p>
+        <button class="cart-btn">Add to Cart</button>
+      </div>
+
+      <!-- Neem Soap -->
+      <div class="product-card">
+        <img src="Neem soap.jpeg" alt="Neem Soap">
+        <h3>Neem Soap</h3>
+
+        <div class="rating" data-value="0">
+          <span class="star" data-value="1">★</span>
+          <span class="star" data-value="2">★</span>
+          <span class="star" data-value="3">★</span>
+          <span class="star" data-value="4">★</span>
+          <span class="star" data-value="5">★</span>
+          <span class="rating-value">0</span>
+        </div>
+
+        <div class="wishlist-reviews">
+          <span class="heart" onclick="toggleWishlist(this)">♡</span>
+          <a href="reviews.html" class="reviews-link">💬 Reviews</a>
+        </div>
+
+        <p class="price">₹75</p>
+        <button class="cart-btn">Add to Cart</button>
+      </div>
+
+      <!-- Aloe Vera Soap -->
+      <div class="product-card">
+        <img src="Alovera soap.jpeg" alt="Aloe Vera Soap">
+        <h3>Aloe Vera Soap</h3>
+
+        <div class="rating" data-value="0">
+          <span class="star" data-value="1">★</span>
+          <span class="star" data-value="2">★</span>
+          <span class="star" data-value="3">★</span>
+          <span class="star" data-value="4">★</span>
+          <span class="star" data-value="5">★</span>
+          <span class="rating-value">0</span>
+        </div>
+
+        <div class="wishlist-reviews">
+          <span class="heart" onclick="toggleWishlist(this)">♡</span>
+          <a href="reviews.html" class="reviews-link">💬 Reviews</a>
+        </div>
+
+        <p class="price">₹115</p>
+        <button class="cart-btn">Add to Cart</button>
+      </div>
+
+      <!-- Turmeric Soap -->
+      <div class="product-card">
+        <img src="Turmeric soap.jpeg" alt="Turmeric Soap">
+        <h3>Turmeric Soap</h3>
+
+        <div class="rating" data-value="0">
+          <span class="star" data-value="1">★</span>
+          <span class="star" data-value="2">★</span>
+          <span class="star" data-value="3">★</span>
+          <span class="star" data-value="4">★</span>
+          <span class="star" data-value="5">★</span>
+          <span class="rating-value">0</span>
+        </div>
+
+        <div class="wishlist-reviews">
+          <span class="heart" onclick="toggleWishlist(this)">♡</span>
+          <a href="reviews.html" class="reviews-link">💬 Reviews</a>
+        </div>
+
+        <p class="price">₹55</p>
+        <button class="cart-btn">Add to Cart</button>
+      </div>
+
+    </div>
+  </main>
+
+  <script>
+    // ⭐ Rating system
+    document.querySelectorAll('.rating .star').forEach(star => {
+      star.addEventListener('click', function() {
+        const ratingDiv = this.parentElement;
+        const value = parseInt(this.getAttribute('data-value'));
+        ratingDiv.setAttribute('data-value', value);
+
+        // update stars
+        ratingDiv.querySelectorAll('.star').forEach(s => {
+          if (parseInt(s.getAttribute('data-value')) <= value) {
+            s.classList.add('active');
+          } else {
+            s.classList.remove('active');
+          }
+        });
+
+        // update number
+        ratingDiv.querySelector('.rating-value').textContent = value;
+      });
+    });
+
+    // ❤️ Wishlist toggle
+    function toggleWishlist(el) {
+      el.classList.toggle("active");
+      el.textContent = el.classList.contains("active") ? "❤️" : "♡";
+    }
+  </script>
+
+
+<!-- Bottom Section with Leaf -->
+  <footer>
+    <div class="footer-icons">
+      <a href="mailto:sdsowndharya@example.com"><img src="https://img.icons8.com/ios-filled/50/2e4634/new-post.png" alt="Email"></a>
+      <a href="https://maps.app.goo.gl/qxtSKuQERLzfXCTf9" target="_blank"><img src="https://img.icons8.com/ios-filled/50/2e4634/marker.png" alt="Location"></a>
+      <a href="https://www.instagram.com/sd.v___?igsh=aGRhNTFubjlmZWdi" target="_blank"><img src="https://img.icons8.com/ios-filled/50/2e4634/instagram-new.png" alt="Instagram"></a>
+    </div>
+    <div class="leaf-bg">
+      <img src="bottom leaf.jpeg" alt="Leaf Border">
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

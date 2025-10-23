@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wishlist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <!-- Header (same as home) -->
+  <header>
+    <div class="top-bar">
+      <h1>About</h1>
+      <div class="icons">
+        <button id="cartBtn"><img src="https://img.icons8.com/ios-filled/50/2e4634/shopping-cart.png" alt="Cart"></button>
+        <button id="menuBtn"><img src="https://img.icons8.com/ios-filled/50/2e4634/menu.png" alt="Menu"></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Dropdown Menu -->
+  <div id="dropdownMenu" class="dropdown-menu">
+    <a href="home.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="benefits.html">Benefits</a>
+    <a href="about.html">About Us</a>
+  </div>
+
+  <!-- Cart Modal -->
+  <div id="cartModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeCart()">×</span>
+      <h2>Your Cart</h2>
+      <p>No items in your cart yet!</p>
+    </div>
+  </div>
+
+
+
+
+
+
+<style>
+/* ===== About Us Section ===== */
+.about-section {
+  max-width: 300px;
+  margin: 20px auto;
+  padding: 15px 10px;
+  background-color: #f1f1f1;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  line-height: 1.7;
+  font-size: 16px;
+  text-align: justify;
+}
+
+/* ===== Contact Us Section ===== */
+
+.contact-section {
+  max-width: 500px;
+  margin: 30px auto 60px auto;
+  background-color: #f1f1f1;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 25px 30px;
+}
+
+.contact-section h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2e4634;
+}
+
+.contact-section label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #2e4634;
+}
+
+.contact-section input,
+.contact-section textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+.contact-section button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background-color: #2e4634;
+  color: white;
+  font-size: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.contact-section button:hover {
+  background-color: #3c5b46;
+}
+
+/* ===== Popup Message ===== */
+.popup {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #2e4634;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  display: none;
+  font-size: 14px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  animation: slideDown 0.3s ease-in-out;
+}
+
+@keyframes slideDown {
+  0% { transform: translateX(-50%) translateY(-20px); opacity: 0; }
+  100% { transform: translateX(-50%) translateY(0); opacity: 1; }
+}
+
+</style>
+</head>
+<body>
+
+<div class="about-section">
+  <p>At <strong>Hopeworth Naturals</strong>, we create pure and gentle products made from natural ingredients.We never add any harmful chemicals or artificial colors to our products.Every item is freshly handmade with care and love.Our goal is to give your skin and hair a healthy, natural glow.We believe in honesty, purity, and the power of nature.</p>
+</div>
+  <h1><small>Contact Us</small></h1>
+<div class="contact-section">
+  <h3>We'd Love to Hear From You!</h3>
+  <label for="name">Your Name</label>
+  <input type="text" id="name" placeholder="Enter your name">
+
+  <label for="number">Your Number</label>
+  <input type="tel" id="number" placeholder="Enter your phone number">
+
+  <label for="comments">Your Comments</label>
+  <textarea id="comments" rows="4" placeholder="Write your message..."></textarea>
+
+  <button onclick="submitForm()">Submit</button>
+</div>
+
+<div class="popup" id="popup">Your message has been sent successfully!</div>
+
+<script>
+function submitForm() {
+  const name = document.getElementById('name').value.trim();
+  const number = document.getElementById('number').value.trim();
+  const comments = document.getElementById('comments').value.trim();
+  const popup = document.getElementById('popup');
+
+  if (name === "" || number === "" || comments === "") {
+    alert("Please fill in all the fields!");
+    return;
+  }
+
+  // Clear fields
+  document.getElementById('name').value = "";
+  document.getElementById('number').value = "";
+  document.getElementById('comments').value = "";
+
+  // Show popup
+  popup.style.display = "block";
+  setTimeout(() => { popup.style.display = "none"; }, 2000);
+}
+</script>
+
+</body>
+</html>
+
+
+  <!-- Footer with Icons -->
+  <footer>
+    <div class="footer-icons">
+      <a href="mailto:sdsowndharya@example.com"><img src="https://img.icons8.com/ios-filled/50/2e4634/new-post.png" alt="Email"></a>
+      <a href="https://maps.app.goo.gl/qxtSKuQERLzfXCTf9" target="_blank"><img src="https://img.icons8.com/ios-filled/50/2e4634/marker.png" alt="Location"></a>
+      <a href="https://www.instagram.com/sd.v___?igsh=aGRhNTFubjlmZWdi" target="_blank"><img src="https://img.icons8.com/ios-filled/50/2e4634/instagram-new.png" alt="Instagram"></a>
+    </div>
+    <div class="leaf-bg">
+      <img src="bottom leaf.jpeg" alt="Leaf Border">
+    </div>
+  </footer>
+<script src="script.js"></script>
+</body>
+</html>
